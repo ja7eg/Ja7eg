@@ -47,4 +47,6 @@
 
 ###
 
-<img src="assets/github-snake.svg" width="100%" alt="JASUR pixel art with an animated snake" />
+<img src="assets/github-snake.svg" alt="Snake animation" />
+
+###

@@ -29,7 +29,7 @@
   <img width="10" alt="" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="45" alt="docker logo"  />
   <img width="10" alt="" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="45" alt="amazonwebservices logo"  />
+  <img src="assets/aws.svg" height="45" alt="amazonwebservices logo"  />
   <img width="10" alt="" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="45" alt="linux logo"  />
   <img width="10" alt="" />
